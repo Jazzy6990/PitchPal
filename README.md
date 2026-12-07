@@ -4,9 +4,7 @@ A demo platform where remote entrepreneurs share startup pitches and connect wit
 
 > **Demo project.** All profiles and pitches are fictional sample data. Posts, reactions and comments are stored only in your browser (`localStorage`). There are no real accounts or passwords.
 
-<!-- Add a screenshot to docs/ and uncomment:
-![PitchPal feed](docs/feed.png)
--->
+![Dashboard](docs/dashboard.png)
 
 ## Features
 - Pitch feed with category, stage and "looking for" details
