@@ -1,37 +1,35 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>login page</title>
-    <link rel="stylesheet" href="signupkastyle.css">
+    <title>Sign up | PitchPal</title>
+    <link rel="stylesheet" href="auth.css">
 </head>
 <body>
-    <div class="signup">
-        <h1>Sign Up</h1>
-        <h4>It's free and only takes a minute</h4>
-        <form action="">
-            <label>First Name
-            <input type="text" name="" required></label>
-            <label>Last Name
-            <input type="text" name="" required></label>
-            <label>Gender
-            <input type="text" name="" required></label>
-            <label>Contact Address
-            <input type="tel" name="" required></label>
-            <label>Address
-            <input type="text" name="" required></label>
-            <label>Email
-            <input type="email" name="" required></label>
-            <label>Password
-            <input type="password" name="" required></label>
-            <input type="submit" name="" value="submit">
+    <main class="card">
+        <h1>Create your profile</h1>
+        <p class="note">It's free and only takes a minute. Demo version: no password, and your profile is stored only in this browser.</p>
+        <form id="signup-form" novalidate>
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+
+            <label for="role">I am an</label>
+            <select id="role" name="role">
+                <option value="entrepreneur">Entrepreneur</option>
+                <option value="investor">Investor</option>
+                <option value="mentor">Mentor</option>
+            </select>
+
+            <p class="form-error" id="form-error" role="alert"></p>
+            <button type="submit">Create profile</button>
         </form>
-        <p>By clicking the Sign up button, you agree to our <br>
-        <a href="">Terms and Condition</a> and <a href="#">Policy Privacy</a>
-        </p>
-        <p>Already have an account <a href="login.html">Login Here</a></p>
-    </div>
+        <p class="alt">Already have a profile? <a href="login.html">Log in here</a></p>
+        <p class="alt"><a href="index.html">Back to the feed</a></p>
+    </main>
+    <script src="auth.js"></script>
 </body>
 </html>

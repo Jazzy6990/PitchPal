@@ -3,26 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>login page</title>
-    <link rel="stylesheet" href="signupkastyle.css">
-    <style>
-        body{
-            height: 100vh;
-        }
-    </style>
+    <title>Log in | PitchPal</title>
+    <link rel="stylesheet" href="auth.css">
 </head>
 <body>
-    <div class="login">
-        <h1>Login</h1>
-        <form action="">
-            <label>Email</label>
-            <input type="email" name="" required>
-            <label>Password</label>
-            <input type="password" name="" required>
-            <input type="submit" name="" value="submit">
-        </form> 
-        <p>Not have a account? <a href="signup.html">Sign up here</a></p>
-    </div>
-    
+    <main class="card">
+        <h1>Log in</h1>
+        <p class="note">Demo version: no password needed. Your profile is stored only in this browser.</p>
+        <form id="login-form" novalidate>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <p class="form-error" id="form-error" role="alert"></p>
+            <button type="submit">Continue</button>
+        </form>
+        <p class="alt">New to PitchPal? <a href="signup.html">Sign up here</a></p>
+        <p class="alt"><a href="index.html">Back to the feed</a></p>
+    </main>
+    <script src="auth.js"></script>
 </body>
 </html>
