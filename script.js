@@ -97,10 +97,10 @@
         const open = openComments.has(p.id);
         const authorBtn = p.own
             ? '<button type="button" class="btn btn-ghost" data-action="delete">Delete</button>'
-            : `<button type="button" class="btn btn-dark" data-action="follow" aria-pressed="${following}">${following ? 'Following' : '+ Follow'}</button>`;
+            : `<button type="button" class="btn btn-follow" data-action="follow" aria-pressed="${following}">${following ? 'Following' : '+ Follow'}</button>`;
 
         return `
-        <article class="pitch" id="pitch-${esc(p.id)}" data-id="${esc(p.id)}">
+        <article class="pitch cat-${esc(p.category.toLowerCase())}" id="pitch-${esc(p.id)}" data-id="${esc(p.id)}">
             <div class="pitch-author">
                 ${avatar(p.author)}
                 <div class="pitch-author-text">
@@ -109,11 +109,11 @@
                 </div>
                 ${authorBtn}
             </div>
-            <div class="pitch-banner cat-${esc(p.category.toLowerCase())}">
-                <span class="tag">${esc(p.category)}</span>
-                ${p.stage ? `<span class="stage">${esc(p.stage)}</span>` : ''}
-            </div>
             <div class="pitch-body">
+                <div class="pitch-meta">
+                    <span class="chip">${esc(p.category)}</span>
+                    ${p.stage ? `<span class="chip chip-outline">${esc(p.stage)}</span>` : ''}
+                </div>
                 <h2 class="pitch-title">${esc(p.title)}</h2>
                 ${p.summary ? `<p>${esc(p.summary)}</p>` : ''}
                 ${p.ask ? `<p class="ask"><strong>Looking for:</strong> ${esc(p.ask)}</p>` : ''}

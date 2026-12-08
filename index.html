@@ -15,6 +15,7 @@
     <header class="site-header">
         <div class="header-top">
             <h1 class="brand">PitchPal</h1>
+            <p class="tagline">Share your pitch. Find your investor.</p>
             <a class="login-link" id="auth-link" href="login.html">
                 <img src="login.svg" alt="">
                 <span>Log in</span>
@@ -39,6 +40,7 @@
 
     <main class="layout">
         <aside class="profile-card" aria-label="Your profile">
+            <div class="profile-cover" aria-hidden="true"></div>
             <span class="avatar avatar-lg" id="profile-avatar" aria-hidden="true">?</span>
             <h2 class="profile-name" id="profile-name">Guest</h2>
             <p class="profile-role" id="profile-role">Not signed in</p>
@@ -65,16 +67,22 @@
                         <option>Climate</option>
                         <option>Finance</option>
                     </select>
-                    <button type="submit" class="btn btn-dark">Post pitch</button>
+                    <button type="submit" class="btn btn-purple">Post pitch</button>
                 </div>
                 <p class="form-error" id="composer-error" role="alert"></p>
             </form>
             <div id="feed"></div>
         </section>
 
-        <aside class="chat-card" aria-label="AI assistant">
-            <h2 class="chat-title">Ask the PitchPal assistant</h2>
-            <iframe src="https://www.chatbase.co/chatbot-iframe/SejHELMKLCootUv9m_e-Y" title="PitchPal assistant chat" loading="lazy"></iframe>
+        <aside class="tips-card" aria-label="Pitch tips">
+            <h2 class="tips-title">Tips for a strong pitch</h2>
+            <ol class="tips-list">
+                <li><strong>Lead with the problem.</strong> Say who has it and why it matters.</li>
+                <li><strong>Be specific.</strong> One clear sentence on what you are building.</li>
+                <li><strong>Name your ask.</strong> Funding, a mentor, a partner or early users.</li>
+                <li><strong>Show progress.</strong> Idea, prototype, MVP or paying customers.</li>
+                <li><strong>Keep it short.</strong> Investors skim, so make the first line count.</li>
+            </ol>
         </aside>
     </main>
 
